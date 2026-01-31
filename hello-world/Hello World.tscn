@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpnuvy7a071ve"]
+
+[ext_resource type="Script" uid="uid://clckitu43a8d2" path="res://label_3d.gd" id="1_1efpq"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+transform = Transform3D(21.75538, 0, 0, 0, 1, 0, 0, 0, 14.538062, 0.68649006, 10.229785, 0)
+
+[node name="Label3D" type="Label3D" parent="."]
+transform = Transform3D(0.9995416, 0, -0.030276798, 0, 1, 0, 0.030276798, 0, 0.9995416, -0.8958545, 11.193471, -0.07472205)
+modulate = Color(0, 0, 0, 1)
+text = "Hello World"
+script = ExtResource("1_1efpq")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.81716347, 11.182349, 1.8534223)
