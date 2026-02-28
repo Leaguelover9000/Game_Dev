@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://db4wy7kjit826"]
+
+[ext_resource type="Script" uid="uid://co5ijb1g1rjgq" path="res://Scripts/player.gd" id="1_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://vnlli0g3kaeb" path="res://platformer_metroidvania asset pack v1.01/herochar sprites(new)/herochar_idle_anim_strip_4.png" id="1_v0iea"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cvnsp"]
+radius = 5.0
+height = 12.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1962876486]
+script = ExtResource("1_cvnsp")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1871345905]
+
+[node name="AgentAnimator" type="Node2D" parent="." unique_id=1251592243]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AgentAnimator" unique_id=2064367022]
+root_node = NodePath("../..")
+
+[node name="Sprite2D" type="Sprite2D" parent="AgentAnimator" unique_id=1078709016]
+position = Vector2(0, -8)
+texture = ExtResource("1_v0iea")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1604930601]
+position = Vector2(-1, -7)
+shape = SubResource("CapsuleShape2D_cvnsp")
